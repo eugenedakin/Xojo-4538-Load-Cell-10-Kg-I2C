@@ -2,7 +2,7 @@
 An I2C 4538 communication with a 10 kilogram Load Cell using Xojo programming language. 
 
 Uses a 10 Kg maximum mass on a Raspberry Pi. This also uses the lgpio library and Eugene's lgpio wrapper. The lgpio wrapper is free and the latest version can be downloaded at: 
-![](https://github.com/eugenedakin/lgpio-GPIO)
+[Github lgpio free library](https://github.com/eugenedakin/lgpio-GPIO)
 
 Below is an example of the program reading a load cell with a weight. The weight measurement can be static (measures once per button click) or live (reads 3 times per second).
 
