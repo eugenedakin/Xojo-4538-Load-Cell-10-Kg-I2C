@@ -8,7 +8,9 @@ Below is an example of the program reading a load cell with a weight.
 
 ![](https://github.com/eugenedakin/Xojo-4538-Load-Cell-10-Kg-I2C/blob/main/NAU7802LoadCell.gif)
 
+
 Here is a picture of the wiring diagram:
+
 ![](https://github.com/eugenedakin/Xojo-4538-Load-Cell-10-Kg-I2C/blob/main/4538WiringDiagram.png)
 
 The lgpio library can be installed Raspberry Pi OS (24 Dec 2026) and instructions are available at https://github.com/joan2937/lg (updated 2024)
