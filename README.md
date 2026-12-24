@@ -1,5 +1,5 @@
 # Xojo-4538-Load-Cell-10-Kg-I2C
-An I2C 4538 communication with a 10 kilogram Load Cell using Xojo
+An I2C 4538 communication with a 10 kilogram Load Cell using Xojo programming language. 
 
 Uses a HX711 module with a 10 Kg maximum mass on a Raspberry Pi. This also uses the lgpio library and Eugene's lgpio wrapper.
 ![](https://github.com/eugenedakin/lgpio-GPIO)
