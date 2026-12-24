@@ -4,7 +4,7 @@ An I2C 4538 communication with a 10 kilogram Load Cell using Xojo programming la
 Uses a HX711 module with a 10 Kg maximum mass on a Raspberry Pi. This also uses the lgpio library and Eugene's lgpio wrapper.
 ![](https://github.com/eugenedakin/lgpio-GPIO)
 
-Below is an example of the program reading a load cell with a weight.
+Below is an example of the program reading a load cell with a weight. The weight measurement can be static (measures once per button click) or live (reads 3 times per second).
 
 ![](https://github.com/eugenedakin/Xojo-4538-Load-Cell-10-Kg-I2C/blob/main/NAU7802LoadCell.gif)
 
